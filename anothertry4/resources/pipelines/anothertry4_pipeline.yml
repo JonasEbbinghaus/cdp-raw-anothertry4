@@ -1,0 +1,8 @@
+resources:
+  pipelines:
+    anothertry4_pipeline:
+      name: anothertry4_pipeline
+      target: anothertry4_${bundle.environment}
+      libraries:
+        - notebook:
+            path: ../../src/dlt_pipeline.ipynb

@@ -1,0 +1,5 @@
+artifacts:
+  anothertry4:
+    type: whl
+    build: uv build
+    path: ..
